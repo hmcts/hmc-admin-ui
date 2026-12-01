@@ -39,7 +39,7 @@
     "@types/config": "3.3.5",
     "@types/cookie-parser": "1.4.10",
     "@types/es6-promisify": "6.0.4",
-    "@types/lodash": "4.17.27",
+    "@types/lodash": "4.17.28",
     "@types/nunjucks": "3.2.6",
     "@types/require-directory": "2.1.7",
     "applicationinsights": "^3.17.1",
