@@ -3,7 +3,6 @@ import request from 'supertest';
 
 import { app } from '../../main/app';
 
-/* eslint-disable jest/expect-expect */
 describe('Singular request type page', () => {
   describe('on GET', () => {
     test('should display the singular request type page', async () => {
