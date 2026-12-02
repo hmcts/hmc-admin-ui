@@ -3,7 +3,6 @@ import request from 'supertest';
 
 import { app } from '../../main/app';
 
-/* eslint-disable jest/expect-expect */
 describe('Bulk upload page', () => {
   describe('on GET', () => {
     test('should display the bulk upload page', async () => {

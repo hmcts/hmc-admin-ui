@@ -88,8 +88,8 @@ export function buildBulkUploadResponseCsv(
         request.validationIssue
           ? 'Validation failed'
           : options.includeValidationIssues
-            ? ''
-            : response?.message || 'No response message returned',
+          ? ''
+          : response?.message || 'No response message returned',
       ];
 
       if (options.includeValidationIssues) {
